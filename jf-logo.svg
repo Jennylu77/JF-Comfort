@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 32" width="40" height="32" role="img" aria-label="JF comfort logo">
+  <defs>
+    <linearGradient id="jfbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c6aa0"/>
+      <stop offset="1" stop-color="#245c85"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="38" height="30" rx="9" fill="url(#jfbg)"/>
+  <text x="20" y="22.5" text-anchor="middle" font-family="Arial, Helvetica, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#ffffff" letter-spacing="0.5">JF</text>
+</svg>
